@@ -98,34 +98,16 @@ header{
   min-width:0;
 }
 
-.mark{
-  display:grid;
-  place-items:center;
-  width:42px;
-  height:42px;
-  border-radius:12px;
-  background:var(--gold);
-  color:var(--black);
-  font-weight:900;
-  flex-shrink:0;
-}
-
 .brand h1{
-  font-size:clamp(16px,4vw,20px);
+  width:100%;
+  max-width:176px;
   margin:0;
-  color:var(--white);
 }
 
-.brand p{
-  font-size:11px;
-  color:var(--gold-light);
-  margin:2px 0 0;
-}
-
-.brand-subtle{
-  font-size:11px;
-  color:var(--muted);
-  margin:2px 0 0;
+.brand-logo{
+  display:block;
+  width:100%;
+  height:auto;
 }
 
 .language{
@@ -502,20 +484,8 @@ footer[hidden]{display:none}
     gap:8px;
   }
 
-  .brand p{
-    display:none;
-  }
-
-  .mark{
-    width:32px;
-    height:32px;
-    border-radius:9px;
-    font-size:13px;
-  }
-
   .brand h1{
-    font-size:15px;
-    line-height:1.15;
+    max-width:140px;
   }
 
   .view-toggle{
@@ -577,9 +547,7 @@ footer[hidden]{display:none}
 }
 @media(max-width:360px){
   .items.card-view{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .brand h1{font-size:14px}
-  .brand{gap:6px}
-  .mark{width:29px;height:29px;font-size:12px}
+  .brand h1{max-width:128px}
   .language{padding:5px 7px}
   .language span{display:none}
   .language select{max-width:52px;font-size:12.5px}

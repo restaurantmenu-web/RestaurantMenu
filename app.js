@@ -395,7 +395,6 @@ function closeModal() {
 
 function render() {
   document.documentElement.lang = lang;
-  $('#title').textContent = 'Restaurant';
   $('#notice').textContent = '';
   $('#feedbackLabel').textContent = text[lang].feedback;
   $('#feedbackBtn').title = text[lang].feedback;
